@@ -3,7 +3,7 @@
 
 package:
   name: r-iq
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 7621b4933eae3456a87773a724f3adef37cbc8b2471106add9b87a6d91117968
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
